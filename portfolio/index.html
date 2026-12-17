@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Ayush Kumar-Full-Stack Web Developer(MERN).Explore my projects,skills, and contact details.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+    
+    <title>Ayush Kumar | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Ayush Kumar</h1>
+        <nav>
+            
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button aria-label="Toggle dark mode" type="button" id="btn">☀️</button>
+
+    </header>
+
+
+    <main>
+        <section id="hero">
+            <div>
+                <p >Hi,I'm Ayush</p>
+                <p >Full-Stack Web Developer</p>
+                <p >I build responsive web apps using MERN stack</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn-primary">View Projects</a>
+                    <a href="#contact" class="btn-sec">Contact Me</a>
+                </div>
+                
+                
+            </div>
+            <img src="asset/ayush.jpeg.png" alt="Ayush kumar" >
+
+
+        </section>
+        <section id="about">
+            <h2>About</h2>
+            <p>I am Ayush kumar and i am a Full-Stack web developer </p>
+            <p> my frontend stack includes React.js,EJS,Css,Bootstrap css,tailwind css</p>
+            <p> my backend stack includes node.js, express.js </p>
+            <p>I have command on database like sql,MongoDb</p>
+            <p>I have made WanderLust project which deployed on Render</p>
+        </section>
+        
+        <section id="projects">
+            <h2>Projects</h2>
+            <article>
+                <h3>Wanderlust</h3>
+                <p>It is a hotel booking website</p>
+                <a href="https://www.WanderLust.com" target="_blank" rel="noopener noreferrer"> Wanderlust live demo</a>
+            </article>
+            <article>
+                <h3>Weather App</h3>
+                <p>It is the react-based weather app which show current weather of city</p>
+                <a href="https://www.weatherApp.com" target="_blank" rel="noopener noreferrer"> Weather live demo</a>
+            </article>
+            <article>
+                <h3>Simon says Game</h3>
+                <p>It is a javascript based game deployed on render</p>
+                <a href="https://www.simonSays.com" target="_blank" rel="noopener noreferrer"> Simon live demo</a>
+            </article>
+        </section>
+        
+        
+        <section id="skills">
+            <h2>Skills</h2>
+            <h3>Frontend:</h3>
+            <ul> 
+                
+                <li>React</li>
+                <li>JavaScript</li>
+                <li>EJS template</li>
+                <li>Jinja2</li>
+            </ul>
+            <h3>Backend:</h3>
+            <ul> 
+                
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>FastAPI</li>
+                <li>Flask</li>
+            </ul>
+            <h3>Databases</h3>
+            <ul> 
+                
+                <li>SQL</li>
+                <li>MongoDB</li>
+            </ul>
+        </section>
+        
+        <section id="contact">
+            <h2>Contact</h2>
+            <p><a href="mailto:akm22150809@gmail.com">Email: akm22150809@gmail.com</a></p>
+            <p  ><a href="https://www.github.com/ayushkumar7398" target="_blank" rel="noopener noreferrer">GitHub: https://www.github.com/ayushkumar7398</a> </p> <!-- noreferrer ka matlab ye hota hai ki jab bhi ap naya link kholenege samebrowser me to norefferer ke through apka browser ye nhi ja payega ki ye link kis page se aaya hai isse privacy maintain hoti hai -->
+
+            <p><a href="https://www.linkedin.com/in/ayush-4064-kumar/" target="_blank" rel="noopener noreferrer">LinkedIn: https://www.linkedin.com/in/ayush-4064-kumar</a> </p><!--noopener ka matlab hota hai ki paka portfolio tab A me khula hai per ap github tab b me kholeneg lekin tab b ko pata chal jayega ki ye tab A se aaya hai due to reference  agar tab B malicious hui to wo tab A ko kisis fake login page per redirect kar de  User Tab B ko band karke wapas aaye to Portfolio ki jagah koi phishing page mile  -->
+
+            <form action="" id="contact-form" novalidate>
+                <div>
+                    <label for="name">Name:</label>
+                    <input type="text" placeholder="Enter your name here" id="name" name="name">
+                    <p id="name-error" aria-live="polite"></p>
+                </div>
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" placeholder="Enter your Email " id="email" name="email">
+                    <p id="email-error" aria-live="polite"></p>
+                </div>
+                <div>
+                    <label for="message">Message:</label>
+                    <textarea name="message" id="message" placeholder="Enter your message" rows="4"></textarea>
+                    <p id="message-error" aria-live="polite"></p>
+                </div>
+                <button type="submit">Send message</button>
+
+            </form>
+            <p id="form-status" aria-live="polite"></p>  <!--success/fail yaha show hoga-->
+        </section>
+
+    </main>
+    <footer> ©️ 2026 Ayush Kumar</footer>
+    <script src="scripts.js" defer></script>
+</body>
+</html>
