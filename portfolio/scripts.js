@@ -98,7 +98,7 @@ form.addEventListener("submit",async (e)=>{
     submitBtn.textContent="Sending..."
     try{
         formStatus.textContent ="Sending...";
-        const response= await fetch("[https://portfolio-smwh.onrender.com/contact](https://portfolio-smwh.onrender.com/contact)",{
+        const response= await fetch("https://portfolio-smwh.onrender.com/contact",{
             method:"POST",
             headers:{
                 "Content-type":"application/json"
