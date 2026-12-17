@@ -114,6 +114,7 @@ form.addEventListener("submit",async (e)=>{
         formStatus.textContent="Message sent successfully";
         form.reset();
     }catch(error){
+        console.error("Contact submit error:", error);
         formStatus.textContent="Server can not be connected , retry"
     }
     finally{
