@@ -67,7 +67,13 @@ app.post("/contact",async(req,res)=>{
 
     
 })
+process.on("uncaughtException", (err) => {
+  console.error("Uncaught Exception:", err);
+});
 
+process.on("unhandledRejection", (reason) => {
+  console.error("Unhandled Rejection:", reason);
+});
 app.listen(port,()=>{
     console.log(`Server running on http://localhost:${port}`);
 })
